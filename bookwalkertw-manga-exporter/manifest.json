@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "BW 后台画布导出",
+  "version": "1.1.0",
+  "minimum_chrome_version": "118",
+  "description": "设置分辨率和页码，将已打开的 BOOK☆WALKER 书页批量保存为 PNG。",
+  "permissions": ["activeTab", "scripting", "debugger", "notifications"],
+  "icons": { "64": "icon.png" },
+  "action": { "default_title": "BW 后台画布导出" },
+  "background": { "service_worker": "worker.js" }
+}
+

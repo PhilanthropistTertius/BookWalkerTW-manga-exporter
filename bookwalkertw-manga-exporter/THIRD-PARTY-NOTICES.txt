@@ -1,0 +1,31 @@
+BW 后台画布导出 · 第三方声明
+
+上游项目：VermiIIi0n/fuckBookWalker
+源代码：https://github.com/VermiIIi0n/fuckBookWalker
+参考版本：02d5a5bfaffe8a28de7c2804f54752abb711c65c
+参考位置：bookphucker/tw.py 中的 get_menu_name 和 go2page（第 97–104 行）。
+涉及位置：本项目 reader-bridge.js 中的阅读器内部翻页接口和页码转换。
+
+上游内容依下列 MIT 许可授权。以下为参考仓库随附的原始许可全文。
+
+MIT License
+
+Copyright (c) VermiIIi0n
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
